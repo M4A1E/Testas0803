@@ -151,14 +151,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: adad5ee712bca4147921f66eb9d8ccc2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  chunkSizeX: 150
-  chunkSizeY: 15
-  chunkSizeZ: 150
+  chunkSizeX: 64
+  chunkSizeY: 32
+  chunkSizeZ: 64
   terrainScale: 0.05
-  climateScale: 0.03
-  baseHeight: 10
+  climateScale: 0.02
+  baseHeight: 15
   heightAmplitude: 10
-  waterLevel: 12
+  waterLevel: 14
   seed: 1234
   Desert: {fileID: 388228422021262285, guid: bd13bd6ba7f977840a26476bc9178253, type: 3}
   Forest: {fileID: 39506593124210084, guid: cd24f84859029e14aab449bd25055d8c, type: 3}
@@ -167,7 +167,7 @@ MonoBehaviour:
   Snow: {fileID: 175212269945771619, guid: 044e98ca3b0deb14c914111db70753fc, type: 3}
   Steppe: {fileID: 8929718271948627845, guid: eb085e1d6b7797d4799f32a9bb197fb4, type: 3}
   Taiga: {fileID: 6214388940481321175, guid: 0f1f297043033244dbdc536ce526c22b, type: 3}
-  tRainForest: {fileID: 7157566031163319388, guid: dc97caaa67ef7ce45b782b38cf6f1fa1, type: 3}
+  TropicalRainForest: {fileID: 7157566031163319388, guid: dc97caaa67ef7ce45b782b38cf6f1fa1, type: 3}
   Tundra: {fileID: 5898334139595227688, guid: eb8a939d3e4db7542a779b89edf066fb, type: 3}
   Water: {fileID: 6028247210125066020, guid: 2a1ab767de57043418ed5fe8d0c4096c, type: 3}
 --- !u!4 &647691327
